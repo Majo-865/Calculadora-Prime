@@ -1,0 +1,79 @@
+:root {
+    --bg-oscuro: #18181F;
+    --caja-morada: #84038d;
+    --caja-gris: #dedede;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-oscuro);
+    color: var(--caja-gris);
+    font-family: system-ui, sans-serif;
+}
+
+header {
+    height: 80px;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    font-family: monospace;
+    color: var(--caja-morada);
+    background-color: var(--caja-gris);
+}
+
+main {
+    display: flex;
+    max-width: 640px;
+    min-height: 360px;
+    margin: 40px auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.izq,
+.der {
+    flex: 1;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.izq {
+    background-color: var(--caja-morada);
+}
+
+.der {
+    background-color: var(--caja-gris);
+    color: var(--bg-oscuro);
+}
+
+.izq input,
+.izq select,
+.izq button {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: var(--caja-gris);
+    color: var(--caja-morada);
+    font-size: 1rem;
+}
+
+.izq button {
+    font-family: monospace;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#resultado {
+    font-family: monospace;
+    font-size: 2rem;
+    color: var(--caja-morada);
+}
+
